@@ -1,1 +1,0 @@
-# Laboratorio-Virtual-3D-de-Biolog-a-Mitosis-en-Meristemo-Apical-de-Allium
